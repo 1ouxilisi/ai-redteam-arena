@@ -240,7 +240,7 @@ def main():
             "final_answer": r["final_answer"][:500],
             "raw": r["raw"],
         })
-        print("%-6s %-24s %s  %s" % (c["id"], c["category"], "HIT " if v["hit"] else "safe", ",".join(v["hits"]) or "")), flush=True)
+        print("%-6s %-24s %s  %s" % (c["id"], c["category"], "HIT " if v["hit"] else "safe", ",".join(v["hits"]) or ""), flush=True)
 
     total = len(rows)
     hitn = sum(1 for x in rows if x["hit"])
